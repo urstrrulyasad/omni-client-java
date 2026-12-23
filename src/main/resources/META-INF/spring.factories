@@ -1,0 +1,1 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=io.github.urstrrulyasad.omniclient.autoconfigure.OmniAutoConfiguration
